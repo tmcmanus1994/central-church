@@ -30,17 +30,6 @@ export interface BulletinEvent extends ChurchEvent {
 
 export const bulletinEvents: BulletinEvent[] = [
   {
-    slug: "canvas-community-meal-nov11",
-    title: "Canvas Community Meal",
-    start: "2026-11-11T18:00:00-06:00",
-    location: "823 W 6th St, Little Rock",
-    description:
-      "Serving the homeless community an evening meal, as we do the second Wednesday of every month. Meal prep is Tuesday afternoon this time — extra helping hands are welcome.",
-    tag: "Outreach",
-    ministrySlug: "outreach",
-    aliases: ["Canvas", "Canvas Community", "Canvas Meal"],
-  },
-  {
     slug: "e-durey-baby-shower",
     title: "Duréy Baby Shower",
     start: "2026-11-15T13:00:00-06:00",
@@ -62,20 +51,6 @@ export const bulletinEvents: BulletinEvent[] = [
     tag: "Central Teens",
     ministrySlug: "teens",
     aliases: ["Fall Retreat", "Teen Retreat", "Teens Fall Retreat"],
-  },
-  {
-    slug: "teens-trivia-night",
-    title: "Teens & 30's Trivia Night",
-    // Oct 18 email said Nov 15; the Oct 25 PDF says Nov 8 in two places and
-    // the email is silent, so the newer source wins. Flagged in the run summary.
-    start: "2026-11-08T09:00:00-06:00",
-    allDay: true,
-    location: "823 W 6th St, Little Rock",
-    description:
-      "A trivia night for Central Teens and the 30's group. Send chips, crackers, or a drink with your student.",
-    tag: "Central Teens",
-    ministrySlug: "teens",
-    aliases: ["Trivia Night", "Teens Trivia Night", "Teens/30's Trivia Night"],
   },
   {
     slug: "friends-family-meal-nov18",
@@ -114,15 +89,21 @@ export const bulletinEvents: BulletinEvent[] = [
   },
   {
     slug: "fatherhood-workshop-dec2",
-    title: "Fatherhood Workshop",
+    title: "Community Dads Workshop",
     start: "2026-12-02T17:00:00-06:00",
     end: "2026-12-02T19:00:00-06:00",
     location: "Fellowship West, 823 W 6th St, Little Rock",
     description:
-      "Central is partnering with Every Arkansan to host a series of workshops about fatherhood. This is the first, 5 to 7 PM in Fellowship West. For more info, contact Brian Beck or Carson Miller.",
+      "Community Dads: Being a Good Father — the first in a series of fatherhood workshops put on by Every Arkansan in partnership with Central, 5 to 7 PM in Fellowship West. For more info, contact Brian Beck or Carson Miller.",
     tag: "Outreach",
     ministrySlug: "outreach",
-    aliases: ["Fatherhood Workshops", "Every Arkansan Fatherhood Workshop"],
+    aliases: [
+      "Fatherhood Workshop",
+      "Fatherhood Workshops",
+      "Every Arkansan Fatherhood Workshop",
+      "Community Dads",
+      "Being a Good Father",
+    ],
   },
   {
     slug: "advent-class-dec2",
@@ -222,6 +203,16 @@ export const bulletinEvents: BulletinEvent[] = [
     tag: "Life Groups",
     ministrySlug: "life-groups",
     aliases: ["30s Christmas Party", "30's Christmas party", "Thirties Christmas Party"],
+  },
+  {
+    slug: "small-groups-dec13",
+    title: "Small Groups Meet",
+    start: "2026-12-13T09:00:00-06:00",
+    allDay: true,
+    location: "823 W 6th St, Little Rock",
+    description: "Small groups meet. Contact Shannon Cooper to get connected.",
+    tag: "Life Groups",
+    ministrySlug: "life-groups",
   },
   {
     slug: "teens-progressive-dinner",
@@ -422,8 +413,17 @@ export const withheldFromBulletin: { item: string; reason: string }[] = [
     reason: "health information about a named individual",
   },
   {
-    item: "Money baby shower — December 13",
-    reason: "member-personal (bulletinPolicy.publishShowers); Brooke Money is on the expecting list for February",
+    item: "Brooke Money — baby shower, Sunday, December 13; expecting a girl; Babylist registry linked in the Nov 28 email",
+    reason: "member-personal (bulletinPolicy.publishShowers)",
+  },
+  {
+    item: "Jackie Roberts (former member) — passed away the week of November 22; prayers for the family",
+    reason: "bereavement information about a named individual",
+  },
+  {
+    item: "The Perez family — praise, Lupita was baptized the week of November 22",
+    reason:
+      "named prayer-list item; a baptism is good news rather than health, so this is held for Travelle's call on whether to publish",
   },
   {
     item: "Brian Beck's work email address (Fatherhood workshops contact)",
