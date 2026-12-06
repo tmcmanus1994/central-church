@@ -30,43 +30,6 @@ export interface BulletinEvent extends ChurchEvent {
 
 export const bulletinEvents: BulletinEvent[] = [
   {
-    slug: "e-durey-baby-shower",
-    title: "Duréy Baby Shower",
-    start: "2026-11-15T13:00:00-06:00",
-    location: "Church Alcove",
-    description: "Baby shower for Emelia Duréy, 1 PM in the alcove. Registered at Babylist.",
-    tag: "All Church",
-    aliases: ["E. Duréy baby shower", "E. Durey baby shower"],
-  },
-  {
-    slug: "teens-fall-retreat",
-    title: "Central Teens Fall Retreat",
-    start: "2026-11-13T00:00:00-06:00",
-    end: "2026-11-15T23:59:00-06:00",
-    allDay: true,
-    location: "Corin Read Christian Camp, Bauxite, AR",
-    offsite: true,
-    description:
-      "Central Teens' Fall Retreat at Corin Read Christian Camp, $50. Check the shared Google Doc for all the info.",
-    tag: "Central Teens",
-    ministrySlug: "teens",
-    aliases: ["Fall Retreat", "Teen Retreat", "Teens Fall Retreat"],
-  },
-  {
-    slug: "friends-family-meal-nov18",
-    title: "Friends and Family Meal",
-    start: "2026-11-18T09:00:00-06:00",
-    allDay: true,
-    location: "823 W 6th St, Little Rock",
-    description:
-      "A \"Friendsgiving\" potluck in the gym with our friends and neighbors receiving the Thanksgiving boxes Central Kids packed. Sign up to bring a dish or a side, to help serve, or best of all to share the meal.",
-    tag: "All Church",
-    ctaLabel: "Sign up to bring a dish",
-    ctaHref:
-      "https://links.breezechms.com/ls/click?upn=u001.I1QWnEUjRQZmeILWJHEKPU4O4vzzz8eV-2BGcq3KM7D2UVZhyFrUShK-2Bkt6Hje6i1LB9-2Fa2-2B5e25h1xI7maeE0nGXAUea7bm1e7kKnv94zl8o-3DwSI__Ku09AMy-2B3ZRmoeP2WV7CZI-2BJM-2Fi0nwKLi1tQUOIAw-2FicUOU25O2ryf-2BhNjP62rjZtVnPWhsN-2Fuuz253MmgKCBjrlnAxGE99H5TX874T3ABIP3AuQHyMTyBKGcqQOd1DtTpEc-2BOAx9QdHSEf4WzpSMIi-2Bep9HUMS0uSRgT8zwB79nxoKiO4I2mt5GfNCjgXs8vih7lUXWCM2JEL-2BGOFgO-2FPGHFJb1zJYVP5vReDDFP1WMu7n5rzkvLNpQ6XHZTggC44W7A1tyLCSi2U-2BhSkrEp3Yv3VfXIAO4EkVWDhWY9OzNi6n7aALs3AIecuqfZb82",
-    aliases: ["Friends & Family Meal", "Friends and Family Dinner", "Thanksgiving Boxes", "Friendsgiving"],
-  },
-  {
     slug: "sunday-funday-nov22",
     title: "Sunday Funday — 2nd Grade",
     start: "2026-11-22T09:00:00-06:00",
@@ -117,6 +80,18 @@ export const bulletinEvents: BulletinEvent[] = [
     aliases: ["Advent", "Advent Class", "Advent Wednesdays", "Advent Series"],
   },
   {
+    slug: "canvas-community-meal-dec9",
+    title: "Canvas Community Meal",
+    start: "2026-12-09T09:00:00-06:00",
+    allDay: true,
+    location: "823 W 6th St, Little Rock",
+    description:
+      "The monthly Canvas Community meal, serving the homeless community an evening meal on the second Wednesday. If you'd like to be connected to serve the meal, email Matt Thomas.",
+    tag: "Outreach",
+    ministrySlug: "outreach",
+    aliases: ["Canvas", "Canvas Community", "Canvas Meal", "Canvas Community Meal"],
+  },
+  {
     slug: "advent-class-dec9",
     title: "Advent Wednesday",
     start: "2026-12-09T18:30:00-06:00",
@@ -150,10 +125,10 @@ export const bulletinEvents: BulletinEvent[] = [
   {
     slug: "ministry-leader-meeting-dec7",
     title: "Ministry Leader Meeting",
-    start: "2026-12-07T09:00:00-06:00",
-    allDay: true,
+    // Time from the Dec 6 bulletin ("Meeting tomorrow 12/7 at 6pm").
+    start: "2026-12-07T18:00:00-06:00",
     location: "823 W 6th St, Little Rock",
-    description: "A meeting for Central's ministry leaders. An RSVP is coming by email — be on the lookout.",
+    description: "A meeting for Central's ministry leaders, 6 PM.",
     tag: "All Church",
     aliases: ["Ministry Leaders Meeting", "Ministry Leaders"],
   },
@@ -203,6 +178,17 @@ export const bulletinEvents: BulletinEvent[] = [
     tag: "Life Groups",
     ministrySlug: "life-groups",
     aliases: ["30s Christmas Party", "30's Christmas party", "Thirties Christmas Party"],
+  },
+  {
+    slug: "homebound-holiday-gifts-dec13",
+    title: "Holiday Gifts for Homebound Members",
+    start: "2026-12-13T09:00:00-06:00",
+    allDay: true,
+    location: "823 W 6th St, Little Rock",
+    description:
+      "To honor our Central family members who are not able to worship with us in person, a holiday gift will be available Sunday, December 13, for delivery by any Central member willing to make a visit. There's a sign-up to bring a gift in the weekly email.",
+    tag: "All Church",
+    aliases: ["Homebound Gifts", "Holiday Gifts", "Shut-in Gifts"],
   },
   {
     slug: "small-groups-dec13",
@@ -413,8 +399,28 @@ export const withheldFromBulletin: { item: string; reason: string }[] = [
     reason: "health information about a named individual",
   },
   {
-    item: "Brooke Money — baby shower, Sunday, December 13; expecting a girl; Babylist registry linked in the Nov 28 email",
+    item: "Brooke Money — baby shower, Sunday, December 13, 1 PM, at Bailey McManus's home in North Little Rock (address in the printed bulletin, not copied here); expecting a girl; Babylist registry linked in the emails. The Nov 28 email said the gym alcove; the Dec 5 email corrected it.",
+    reason: "member-personal (bulletinPolicy.publishShowers); a member's home address on top",
+  },
+  {
+    item: "Two more baby showers anticipated in January (per the Dec 5 email, no names or dates yet)",
     reason: "member-personal (bulletinPolicy.publishShowers)",
+  },
+  {
+    item: "Tom Hess — battling pneumonia and Flu A",
+    reason: "health information about a named individual",
+  },
+  {
+    item: "Mark Adkison's dad, Ralph — prayers for his recovery, and for Sydney as she cares for him (the Oct bulletin had reported him as having passed; the Dec 6 bulletin lists him under recovery)",
+    reason: "health information about named individuals; the two bulletins conflict, so nothing is inferred",
+  },
+  {
+    item: "Amy Berryman — appendix removed; prayers for healing after surgery",
+    reason: "health information about a named individual",
+  },
+  {
+    item: "Parish Pollard — knee surgery the week of December 6; prayers for the procedure and recovery",
+    reason: "health information about a named individual",
   },
   {
     item: "Jackie Roberts (former member) — passed away the week of November 22; prayers for the family",

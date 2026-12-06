@@ -78,43 +78,40 @@ export interface Bulletin {
 }
 
 export const bulletin: Bulletin = {
-  weekOf: "November 29, 2026",
+  weekOf: "December 6, 2026",
 
   announcements: [
     {
-      title: "Community Dads workshop — this Wednesday, December 2",
-      body: "This Wednesday is the Community Dads workshop put on by Every Arkansan, from 5 to 7 PM in Fellowship West. Central is partnering with Every Arkansan on a series of workshops about fatherhood, and this is the first. If you'd like more info, contact Brian Beck or Carson Miller.",
-    },
-    {
-      title: "Toy Store is approaching — December 12",
-      body: "The final countdown to Toy Store isn't on, but it's approaching! Reminder: this event is Saturday, December 12, from 7 AM to noon. Block out your whole morning. Just do it. Here is the sign-up for ways to volunteer. For the shoppers, gift ideas (and links!) for each age group are posted in the Facebook group, and a printed gift guide with photos is on the lobby table — every age is in need of gifts. An updated gift count is on Facebook and in the weekly email if you'd like to see where things are. Thank you for loving these families in our Central community!",
+      title: "Toy Store — the final countdown to Saturday, December 12",
+      body: "This is the final countdown to Toy Store! Saturday is Central's annual Toy Store event, 7 AM to noon — an all-hands-on-deck kind of event, and more hands are needed. Opportunities to participate this week and on Saturday still linger on the sign-up. Final call for toy donations: links to deals and steals are on our Facebook page, and see the weekly email for the toy count as of December 3. Should you prefer to have a designated shopper sub in, totally fine — monetary donations can be given through our giving portal (PushPay). Also consider gift cards for the big kids! Wrapping paper, boxes, and bags would also be a welcome addition to the foray of festive fun. Thank you for loving these families in our Central community!",
       href: "https://links.breezechms.com/ls/click?upn=u001.I1QWnEUjRQZmeILWJHEKPU4O4vzzz8eV-2BGcq3KM7D2Uewf1tcPqQEO5kTANtgBiKcof2i6S4swlmyp7YpmkU8a8aTZrWWn-2BHRSns07lRzds-3Dmbca_Ku09AMy-2B3ZRmoeP2WV7CZI-2BJM-2Fi0nwKLi1tQUOIAw-2FicUOU25O2ryf-2BhNjP62rjZtVnPWhsN-2Fuuz253MmgKCBmJ-2Bo5Anxrrkp38s9EOcNI4C1R9lsjGsHoB4K8YIBUsHS6B-2Fb8l7nZNOJ3zW4uyktezVXvl-2BTdcV0JLzLv-2BvG-2Fjw-2FywPlN-2BazpaderA6rOCYT4JtOZa24wQcMdR7QR02dtG-2BIgtpVgMff6QNzfAGPGlY9XKbv2kqM-2FTPoU6kupLt-2FfQYJ9Hm6JPnMhamG6jIwXrMdp7l9fh1xcVTiHx-2FpCgv-2FDO1Djaei2GWjSr4RfYS",
       contact: { name: "Lacey Hines", email: "lacey@arcentralchurch.org" },
     },
     {
-      title: "Classes are shifting — all of them",
-      body: "After this Sunday, Sunday mornings will be various elective topics chosen by class teachers. Wednesday nights will be Advent-focused for adults — three weeks only (December 2, 9, and 16), hosted by Steven Hovater and company in Fellowship East, and all are welcome. Helping Hands will pause for the month, and kids' classes continue as usual. Classes will be cancelled for the holidays on December 23, 27, and 30 — that's two Wednesdays and a Sunday morning. Stay tuned for the January/winter schedule in a few weeks.",
+      title: "Canvas Community meal — this Wednesday, December 9",
+      body: "The monthly Canvas Community meal is this Wednesday. If you'd like to be connected to serve the meal, email Matt.",
+      contact: { name: "Matt Thomas", email: "matt@arcentralchurch.org" },
     },
     {
-      title: "Family Style Communion — next Sunday, December 6",
-      body: "Next week we will have family style communion. Small groups meet that day too.",
+      title: "Holiday gifts for our homebound members — December 13",
+      body: "To honor our Central family members who are not able to worship with us in person, a holiday gift will be available on Sunday, December 13, for delivery by any Central member willing to make a visit. There is a sign-up to bring a gift in the weekly email.",
     },
     {
-      title: "Mentors wanted",
-      body: "Mentors are wanted and needed for a few kids in the mentoring program! Contact Landon Dillie for more information — or with your answer of YES.",
+      title: "Classes this month",
+      body: "Sunday mornings are various elective topics chosen by class teachers. Wednesday nights are Advent worship for adults, led by Steven Hovater in Fellowship East, through December 16. Helping Hands is paused for the month, and kids' classes continue as usual. Class cancellations for the holidays: December 23, 27, and 30. Stay tuned for the January/winter schedule.",
     },
     {
       title: "Central Teens",
-      body: "The Progressive Dinner is Sunday, December 13. Reminder that students should bring a small ($5) gift for the gift exchange. Small group next week at the Mosleys'.",
+      body: "Small group tonight at the Mosleys' — let James know you're coming! The Progressive Dinner is Sunday, December 13; details are on the Google Doc. Reminder that students should bring a small ($5) gift for the gift exchange.",
       contact: { name: "James Mosley", email: "james@arcentralchurch.org" },
     },
     {
-      title: "Ministry leaders — meeting December 7",
-      body: "Ministry leaders, mark your calendar for a meeting on Monday, December 7. An RSVP is coming your way via email — be on the lookout!",
+      title: "Ministry leaders — meeting tomorrow, December 7 at 6 PM",
+      body: "Ministry leaders, the meeting is tomorrow, Monday, December 7, at 6 PM.",
     },
     {
       title: "Year-end giving statements",
-      body: "Speaking of January: year-end giving statements will go out by email at the end of the month. If you're reading this, your family will receive one with no further clicking from you. But if you have a friend down the pew who doesn't read the email and scans the bulletin week to week, do them a holiday kindness and remind them to send Jessica their email. It's so easy!",
+      body: "Year-end giving statements will be sent via email again this year. Now is a good time to check that your contact info is correct on Breeze. Email Jessica if you need help.",
       contact: { name: "Jessica Ward", email: "jessica@arcentralchurch.org" },
     },
     {
@@ -128,7 +125,7 @@ export const bulletin: Bulletin = {
     },
     {
       title: "Coming up",
-      body: "Sunday, December 6: Family Style Communion and small groups meet. Monday, December 7: ministry leader meeting, and Toy Store prep runs December 7–11. Saturday, December 12: Toy Store and the 30's Christmas Party. Sunday, December 13: small groups meet and the Central Teens Progressive Dinner. No classes December 23, 27, or 30.",
+      body: "Today: Family Style Communion and small groups meet. Monday, December 7: ministry leader meeting at 6 PM, and Toy Store prep runs December 7–11. Wednesday, December 9: Canvas Community meal and Advent worship. Saturday, December 12: Toy Store and the 30's Christmas Party. Sunday, December 13: small groups meet, holiday gifts for homebound members, and the Central Teens Progressive Dinner. No classes December 23, 27, or 30.",
     },
     {
       title: "Reserving a room",
@@ -219,7 +216,7 @@ export const bulletin: Bulletin = {
     {
       name: "Adult Classes",
       detail:
-        "Starting December 6, adult classes study various elective topics chosen by class teachers. No classes on Sunday, December 27.",
+        "Adult classes are studying various elective topics chosen by class teachers. No classes on Sunday, December 27.",
       room: "Fellowship East & West, SGC Upstairs",
     },
     {
@@ -251,7 +248,7 @@ export const bulletin: Bulletin = {
       detail:
         "Advent worship nights for adults, three weeks only — December 2, 9, and 16. All are welcome. No Wednesday night class on December 23 or 30.",
       room: "Fellowship East",
-      teacher: "Steven Hovater and company",
+      teacher: "Steven Hovater",
     },
     {
       name: "Helping Hands",
@@ -269,21 +266,21 @@ export const bulletin: Bulletin = {
 
   orderOfWorship: [
     "As you enter the auditorium, pick up a communion packet in the lobby",
-    "Blessed Be the Lord God Almighty (72)",
+    "O Come Let Us Adore Him (264)",
     "Welcome",
-    "I Will Call Upon the Lord (63)",
-    "Light the Fire",
-    "When I Survey the Wondrous Cross (315)",
+    "We Praise Thee O God (2)",
+    "Let God Arise",
     "Communion",
-    "Be Still, My Soul (689)",
+    "Wonderful, Merciful, Savior",
+    "Jesus, Let Us Come to Know You (768)",
+    "Jesus Is Lord (180)",
+    "Worthy Is the Lamb",
     "Dismiss Children's Church",
-    "Hymn of Heaven",
+    "Magnificat",
     "Scripture Reading",
     "Sermon: Steven Hovater",
-    "Where He Leads I'll Follow (417)",
+    "Fairest Lord Jesus (288)",
     "Family News",
-    "When We All Get to Heaven (853)",
-    "Sending Blessing",
   ],
 
   kidsClosetNeeds: [
@@ -321,6 +318,7 @@ export const bulletin: Bulletin = {
   ],
 
   archive: [
+    "November 29, 2026",
     "November 22, 2026",
     "November 15, 2026",
     "November 8, 2026",
