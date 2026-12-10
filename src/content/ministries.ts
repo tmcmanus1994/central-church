@@ -83,6 +83,19 @@ export interface Ministry {
     href: string;
     image?: string;
   };
+  /**
+   * A partner organization shown right under the intro: its logo on a light
+   * panel, then a short explanation and one action. `logo.src` is a path
+   * under /public; width/height are the file's pixel size, for next/image.
+   */
+  partner?: {
+    eyebrow: string;
+    title: string;
+    body: string;
+    logo: { src: string; alt: string; width: number; height: number };
+    label: string;
+    href: string;
+  };
   /** Shows the SafetyTagline callout — set for pages families with kids read most. */
   showSafetyNote?: boolean;
   related?: { label: string; href: string }[];
@@ -356,6 +369,19 @@ export const ministries: Ministry[] = [
       "Central has sat on West 6th Street for generations, and the neighborhood around us is the ministry. Downtown Little Rock and the 72202 zip code just south of us hold some of the highest poverty rates in Arkansas — and also some of the city's most resilient families, hardest-working parents, and best neighbors. We're not here to fix them. We're here because we're part of the same few blocks.",
     intro2:
       "Everything below runs year-round, mostly out of our own building, and almost all of it is staffed by volunteers from the congregation. If you live nearby and need something, come get it — there's no membership test and no paperwork. If you want to help, there's a job waiting.",
+    partner: {
+      eyebrow: "Community Partners",
+      title: "Get linked with the resources you need",
+      body: "Central is in partnership with Every Arkansan and 100 Families, where individuals can be linked with the resources they need. For a referral, please contact Matt Thomas.",
+      logo: {
+        src: "/brand/partners/every-arkansan.png",
+        alt: "Every Arkansan",
+        width: 2472,
+        height: 194,
+      },
+      label: "Contact Matt for a Referral",
+      href: "mailto:matt@arcentralchurch.org?subject=Referral%20request",
+    },
     weeklyHeading: "What Runs Every Week",
     weekly: [
       {

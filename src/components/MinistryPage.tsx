@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import type { Ministry } from "@/content/ministries";
 import type { ChurchEvent } from "@/content/events";
@@ -63,6 +64,43 @@ export function MinistryPage({
             <p className="m-0 text-base leading-[1.7] text-body text-pretty-wrap lg:text-[17px]">
               {ministry.intro2}
             </p>
+          ) : null}
+
+          {ministry.partner ? (
+            <section
+              aria-labelledby="partner-heading"
+              className="mt-2 overflow-hidden rounded-[18px] border border-line lg:mt-4"
+            >
+              <div className="flex items-center justify-center border-b border-line bg-surface px-8 py-9 lg:py-11">
+                <Image
+                  src={ministry.partner.logo.src}
+                  alt={ministry.partner.logo.alt}
+                  width={ministry.partner.logo.width}
+                  height={ministry.partner.logo.height}
+                  sizes="(min-width: 1024px) 380px, 80vw"
+                  className="h-auto w-full max-w-[380px]"
+                />
+              </div>
+              <div className="flex flex-col gap-2 p-5 lg:p-7">
+                <span className="text-[11px] font-bold tracking-[.14em] uppercase text-primary">
+                  {ministry.partner.eyebrow}
+                </span>
+                <h2
+                  id="partner-heading"
+                  className="m-0 font-display text-[22px] leading-[1.15] tracking-[-.02em] lg:text-[28px]"
+                >
+                  {ministry.partner.title}
+                </h2>
+                <p className="m-0 text-[15.5px] leading-[1.6] text-body lg:text-base">
+                  {ministry.partner.body}
+                </p>
+                <div className="mt-2">
+                  <Button href={ministry.partner.href} size="md">
+                    {ministry.partner.label}
+                  </Button>
+                </div>
+              </div>
+            </section>
           ) : null}
 
           {ministry.showSafetyNote ? <SafetyTagline /> : null}
