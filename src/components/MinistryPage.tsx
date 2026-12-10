@@ -12,6 +12,7 @@ import { MinistryBanner } from "./MinistryBanner";
 import { RemindSignup } from "./RemindSignup";
 import { SafetyTagline } from "./SafetyTagline";
 import { ImageSlot } from "./ImageSlot";
+import { StickyAside } from "./StickyAside";
 import { Reveal } from "@/components/Reveal";
 
 /** Narrows a built-up string to a PhotoKey only when the registry has it. */
@@ -302,13 +303,17 @@ export function MinistryPage({
           ) : null}
         </div>
 
-        <aside className="flex flex-col gap-5">
+        <StickyAside className="flex flex-col gap-5">
           {/* On desktop the contact card follows the reader down the page,
               parked just under the sticky header (127px tall at lg). Only this
               card sticks: the whole column can run taller than a laptop
-              screen, so the cards below scroll up behind it instead. */}
+              screen, so the cards below fade out as they rise into it
+              (StickyAside). */}
           {ministry.contact ? (
-            <div className="flex flex-col items-center gap-3.5 rounded-[18px] border border-line bg-white p-6 text-center lg:sticky lg:top-[151px] lg:z-10 lg:p-7">
+            <div
+              data-sticky-contact
+              className="flex flex-col items-center gap-3.5 rounded-[18px] border border-line bg-white p-6 text-center lg:sticky lg:top-[151px] lg:z-10 lg:p-7"
+            >
               <ImageSlot
                 photoKey={key(`ministry.${ministry.slug}.contact`)}
                 sizes="(min-width: 1024px) 200px, 40vw"
@@ -335,7 +340,7 @@ export function MinistryPage({
           ) : null}
 
           {recurring.length > 0 ? (
-            <div className="flex flex-col gap-3 rounded-[18px] border border-teal-border bg-teal-50 p-6">
+            <div data-fade-under className="flex flex-col gap-3 rounded-[18px] border border-teal-border bg-teal-50 p-6">
               <span className="text-[11px] font-bold tracking-[.16em] uppercase text-teal-muted">
                 {labels.recurring}
               </span>
@@ -352,7 +357,7 @@ export function MinistryPage({
           ) : null}
 
           {ministry.related ? (
-            <div className="flex flex-col gap-2.5 rounded-[18px] border border-line p-6">
+            <div data-fade-under className="flex flex-col gap-2.5 rounded-[18px] border border-line p-6">
               <span className="text-[11px] font-bold tracking-[.16em] uppercase text-muted">
                 {labels.related}
               </span>
@@ -367,7 +372,7 @@ export function MinistryPage({
               ))}
             </div>
           ) : null}
-        </aside>
+        </StickyAside>
       </div>
 
       {/* Video and gallery are independent — Kids Closet has both. */}
