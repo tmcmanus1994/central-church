@@ -25,6 +25,14 @@ export interface KidsReel {
 
 export const kidsReels: KidsReel[] = [
   {
+    slug: "central-kids-reel-dec-2026",
+    title: "Central Kids Reel — December 2026",
+    month: "December",
+    year: "2026",
+    vimeoUrl: "https://vimeo.com/1254127177?fl=ip&fe=ec&share=copy",
+    embedUrl: "https://player.vimeo.com/video/1254127177",
+  },
+  {
     slug: "central-kids-reel-nov-2026",
     title: "Central Kids Reel — November 2026",
     month: "November",
