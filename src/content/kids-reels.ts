@@ -29,7 +29,7 @@ export const kidsReels: KidsReel[] = [
     title: "Central Kids Reel — December 2026",
     month: "December",
     year: "2026",
-    vimeoUrl: "https://vimeo.com/1254127177?fl=ip&fe=ec&share=copy",
+    vimeoUrl: "https://vimeo.com/1254127177",
     embedUrl: "https://player.vimeo.com/video/1254127177",
   },
   {
