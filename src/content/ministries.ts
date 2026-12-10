@@ -386,8 +386,8 @@ export const ministries: Ministry[] = [
         {
           src: "/brand/partners/100-families.svg",
           alt: "100 Families",
-          width: 1138,
-          height: 818,
+          width: 363,
+          height: 261,
           displayHeight: 74,
         },
       ],
