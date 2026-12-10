@@ -130,9 +130,9 @@ export const annualPhotos: Record<string, Record<string, string>> = {
     Winterfest: "/photos/teens-winterfest.webp",
     Uplift: "/photos/teens-uplift.webp",
   },
-  // Keys must match the titles in ministries.ts exactly. Canvas Community Meal
-  // has no photo yet: add "Canvas Community Meal": "/photos/<file>" once one lands.
+  // Keys must match the titles in ministries.ts exactly.
   outreach: {
+    "Canvas Community Meal": "/photos/outreach-canvas-community-meal.webp",
     "OnRamp Mentoring": "/photos/outreach-onramp-mentoring.webp",
     "Back to School Event": "/photos/event-backpack-giveaway.webp",
     "Trunk-or-Treat": "/photos/outreach-trunk-or-treat.webp",
