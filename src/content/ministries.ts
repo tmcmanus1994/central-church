@@ -84,15 +84,17 @@ export interface Ministry {
     image?: string;
   };
   /**
-   * A partner organization shown right under the intro: its logo on a light
-   * panel, then a short explanation and one action. `logo.src` is a path
-   * under /public; width/height are the file's pixel size, for next/image.
+   * Partner organizations shown right under the intro: their logos side by
+   * side on a light panel, then a short explanation and one action. Each
+   * `src` is a path under /public; width/height are the file's intrinsic
+   * size (for next/image), displayHeight its rendered height in px at desktop
+   * size, so a wide wordmark and a stacked mark can sit at matching weight.
    */
   partner?: {
     eyebrow: string;
     title: string;
     body: string;
-    logo: { src: string; alt: string; width: number; height: number };
+    logos: { src: string; alt: string; width: number; height: number; displayHeight: number }[];
     label: string;
     href: string;
   };
@@ -373,12 +375,22 @@ export const ministries: Ministry[] = [
       eyebrow: "Community Partners",
       title: "Get linked with the resources you need",
       body: "Central is in partnership with Every Arkansan and 100 Families, where individuals can be linked with the resources they need. For a referral, please contact Matt Thomas.",
-      logo: {
-        src: "/brand/partners/every-arkansan.png",
-        alt: "Every Arkansan",
-        width: 2472,
-        height: 194,
-      },
+      logos: [
+        {
+          src: "/brand/partners/every-arkansan.png",
+          alt: "Every Arkansan",
+          width: 2472,
+          height: 194,
+          displayHeight: 26,
+        },
+        {
+          src: "/brand/partners/100-families.svg",
+          alt: "100 Families",
+          width: 1138,
+          height: 818,
+          displayHeight: 74,
+        },
+      ],
       label: "Contact Matt for a Referral",
       href: "mailto:matt@arcentralchurch.org?subject=Referral%20request",
     },

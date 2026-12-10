@@ -1,3 +1,4 @@
+import type { CSSProperties } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import type { Ministry } from "@/content/ministries";
@@ -71,15 +72,28 @@ export function MinistryPage({
               aria-labelledby="partner-heading"
               className="mt-2 overflow-hidden rounded-[18px] border border-line lg:mt-4"
             >
-              <div className="flex items-center justify-center border-b border-line bg-surface px-8 py-9 lg:py-11">
-                <Image
-                  src={ministry.partner.logo.src}
-                  alt={ministry.partner.logo.alt}
-                  width={ministry.partner.logo.width}
-                  height={ministry.partner.logo.height}
-                  sizes="(min-width: 1024px) 380px, 80vw"
-                  className="h-auto w-full max-w-[380px]"
-                />
+              <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-5 border-b border-line bg-surface px-6 py-8 lg:gap-x-10 lg:py-10">
+                {ministry.partner.logos.map((logo, i) => (
+                  <div key={logo.src} className="flex items-center gap-x-8 lg:gap-x-10">
+                    {i > 0 ? (
+                      <span
+                        aria-hidden="true"
+                        className="hidden font-display text-[34px] leading-none text-primary sm:block"
+                      >
+                        +
+                      </span>
+                    ) : null}
+                    <Image
+                      src={logo.src}
+                      alt={logo.alt}
+                      width={logo.width}
+                      height={logo.height}
+                      unoptimized={logo.src.endsWith(".svg")}
+                      style={{ "--logo-h": `${logo.displayHeight}px` } as CSSProperties}
+                      className="h-[calc(var(--logo-h)*0.8)] w-auto sm:h-[var(--logo-h)]"
+                    />
+                  </div>
+                ))}
               </div>
               <div className="flex flex-col gap-2 p-5 lg:p-7">
                 <span className="text-[11px] font-bold tracking-[.14em] uppercase text-primary">
