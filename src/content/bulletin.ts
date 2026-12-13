@@ -78,36 +78,32 @@ export interface Bulletin {
 }
 
 export const bulletin: Bulletin = {
-  weekOf: "December 6, 2026",
+  weekOf: "December 13, 2026",
 
   announcements: [
     {
-      title: "Toy Store — the final countdown to Saturday, December 12",
-      body: "This is the final countdown to Toy Store! Saturday is Central's annual Toy Store event, 7 AM to noon — an all-hands-on-deck kind of event, and more hands are needed. Opportunities to participate this week and on Saturday still linger on the sign-up. Final call for toy donations: links to deals and steals are on our Facebook page, and see the weekly email for the toy count as of December 3. Should you prefer to have a designated shopper sub in, totally fine — monetary donations can be given through our giving portal (PushPay). Also consider gift cards for the big kids! Wrapping paper, boxes, and bags would also be a welcome addition to the foray of festive fun. Thank you for loving these families in our Central community!",
-      href: "https://links.breezechms.com/ls/click?upn=u001.I1QWnEUjRQZmeILWJHEKPU4O4vzzz8eV-2BGcq3KM7D2Uewf1tcPqQEO5kTANtgBiKcof2i6S4swlmyp7YpmkU8a8aTZrWWn-2BHRSns07lRzds-3Dmbca_Ku09AMy-2B3ZRmoeP2WV7CZI-2BJM-2Fi0nwKLi1tQUOIAw-2FicUOU25O2ryf-2BhNjP62rjZtVnPWhsN-2Fuuz253MmgKCBmJ-2Bo5Anxrrkp38s9EOcNI4C1R9lsjGsHoB4K8YIBUsHS6B-2Fb8l7nZNOJ3zW4uyktezVXvl-2BTdcV0JLzLv-2BvG-2Fjw-2FywPlN-2BazpaderA6rOCYT4JtOZa24wQcMdR7QR02dtG-2BIgtpVgMff6QNzfAGPGlY9XKbv2kqM-2FTPoU6kupLt-2FfQYJ9Hm6JPnMhamG6jIwXrMdp7l9fh1xcVTiHx-2FpCgv-2FDO1Djaei2GWjSr4RfYS",
-      contact: { name: "Lacey Hines", email: "lacey@arcentralchurch.org" },
+      title: "Thank you for Toy Store!",
+      body: "The biggest thank you for supporting and serving our Central friends and neighbors through all the efforts with Toy Store. Whether you shopped til you dropped, donated, wrapped, taped, prayed, or provided food — it's appreciated greatly!",
     },
     {
-      title: "Canvas Community meal — this Wednesday, December 9",
-      body: "The monthly Canvas Community meal is this Wednesday. If you'd like to be connected to serve the meal, email Matt.",
-      contact: { name: "Matt Thomas", email: "matt@arcentralchurch.org" },
+      title: "Letters from Mexico City and Tulsa",
+      body: "There's a letter from Gonzalo attached to this week's email! He does such a good job introducing us to our brothers and sisters in Mexico City and how they are all sharing in the Lord's mission there. Be encouraged! Also enjoy an update from Andy Landes in Tulsa — his most recent letter is attached too. It is sure to bring the joy of the Lord to you. What wonderful things He has done and is doing in Tulsa!",
     },
     {
-      title: "Holiday gifts for our homebound members — December 13",
-      body: "To honor our Central family members who are not able to worship with us in person, a holiday gift will be available on Sunday, December 13, for delivery by any Central member willing to make a visit. There is a sign-up to bring a gift in the weekly email.",
+      title: "Flying Solo — New Year's Eve",
+      body: "There is a New Year's Eve event for adults of all ages who are single. It's intended to kick off a support group called Flying Solo. Marilyn Baker and Neicey Morris-Foster are the contacts for info; details are in this week's email.",
+    },
+    {
+      title: "Men's Prayer Pods — year 2",
+      body: "Men, if you participated in Prayer Pods last year and had a positive experience, you're in luck: it's time to consider year 2! If you missed last January, it's your time to shine and get connected. Josh Ward is your contact for more info and signing up.",
+    },
+    {
+      title: "Next semester: Key Moments in Church History",
+      body: "Get excited for next semester's adult Bible classes on Sunday morning — Key Moments in Church History. You think history is boring? Maybe sometimes, but this will surely be an interesting study. Try it out, come on. You know you're a little interested…",
     },
     {
       title: "Classes this month",
-      body: "Sunday mornings are various elective topics chosen by class teachers. Wednesday nights are Advent worship for adults, led by Steven Hovater in Fellowship East, through December 16. Helping Hands is paused for the month, and kids' classes continue as usual. Class cancellations for the holidays: December 23, 27, and 30. Stay tuned for the January/winter schedule.",
-    },
-    {
-      title: "Central Teens",
-      body: "Small group tonight at the Mosleys' — let James know you're coming! The Progressive Dinner is Sunday, December 13; details are on the Google Doc. Reminder that students should bring a small ($5) gift for the gift exchange.",
-      contact: { name: "James Mosley", email: "james@arcentralchurch.org" },
-    },
-    {
-      title: "Ministry leaders — meeting tomorrow, December 7 at 6 PM",
-      body: "Ministry leaders, the meeting is tomorrow, Monday, December 7, at 6 PM.",
+      body: "Sunday mornings are various elective topics chosen by class teachers. Wednesday night Advent worship for adults, led by Steven Hovater in Fellowship East, wraps up December 16. Helping Hands is paused for the month, and kids' classes continue as usual. Class cancellations for the holidays: December 23, 27, and 30.",
     },
     {
       title: "Year-end giving statements",
@@ -125,7 +121,7 @@ export const bulletin: Bulletin = {
     },
     {
       title: "Coming up",
-      body: "Today: Family Style Communion and small groups meet. Monday, December 7: ministry leader meeting at 6 PM, and Toy Store prep runs December 7–11. Wednesday, December 9: Canvas Community meal and Advent worship. Saturday, December 12: Toy Store and the 30's Christmas Party. Sunday, December 13: small groups meet, holiday gifts for homebound members, and the Central Teens Progressive Dinner. No classes December 23, 27, or 30.",
+      body: "Today: small groups meet, holiday gifts for homebound members, and the Central Teens Progressive Dinner. Wednesday, December 16: the last Advent worship night. No classes December 23, 27, or 30. New Year's Eve: Flying Solo kicks off. In January: Key Moments in Church History begins on Sunday mornings, and men's Prayer Pods start year 2.",
     },
     {
       title: "Reserving a room",
@@ -216,7 +212,7 @@ export const bulletin: Bulletin = {
     {
       name: "Adult Classes",
       detail:
-        "Adult classes are studying various elective topics chosen by class teachers. No classes on Sunday, December 27.",
+        "Adult classes are studying various elective topics chosen by class teachers. No classes on Sunday, December 27. Next semester: Key Moments in Church History.",
       room: "Fellowship East & West, SGC Upstairs",
     },
     {
@@ -318,6 +314,7 @@ export const bulletin: Bulletin = {
   ],
 
   archive: [
+    "December 6, 2026",
     "November 29, 2026",
     "November 22, 2026",
     "November 15, 2026",

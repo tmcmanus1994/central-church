@@ -30,27 +30,6 @@ export interface BulletinEvent extends ChurchEvent {
 
 export const bulletinEvents: BulletinEvent[] = [
   {
-    slug: "sunday-funday-nov22",
-    title: "Sunday Funday — 2nd Grade",
-    start: "2026-11-22T09:00:00-06:00",
-    allDay: true,
-    location: "Central Kids Wing",
-    description: "Sunday Funday for Central Kids' 2nd graders.",
-    tag: "Central Kids",
-    ministrySlug: "children",
-    aliases: ["Sunday Funday", "Sunday Funday- 2nd gr."],
-  },
-  {
-    slug: "mixgiving-nov22",
-    title: "Mixgiving",
-    start: "2026-11-22T09:00:00-06:00",
-    allDay: true,
-    location: "823 W 6th St, Little Rock",
-    description: "The Mix's Thanksgiving gathering for Central's young adults.",
-    tag: "All Church",
-    aliases: ["Mix Thanksgiving", "The Mix Thanksgiving"],
-  },
-  {
     slug: "fatherhood-workshop-dec2",
     title: "Community Dads Workshop",
     start: "2026-12-02T17:00:00-06:00",
@@ -421,6 +400,14 @@ export const withheldFromBulletin: { item: string; reason: string }[] = [
   {
     item: "Parish Pollard — knee surgery the week of December 6; prayers for the procedure and recovery",
     reason: "health information about a named individual",
+  },
+  {
+    item: "January baby showers — Kelsey Swearengen (January 10, expecting a girl, Babylist registry linked in the Dec 12 email) and Madi Davis (January 24, expecting a boy)",
+    reason: "member-personal (bulletinPolicy.publishShowers)",
+  },
+  {
+    item: "Josh Ward's personal email address (men's Prayer Pods contact)",
+    reason: "personal email address; the announcement names him only",
   },
   {
     item: "Jackie Roberts (former member) — passed away the week of November 22; prayers for the family",
