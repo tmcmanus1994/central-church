@@ -230,3 +230,13 @@ details.faq[open] summary .faq-icon::after {
   height: auto;
   border-radius: 12px;
 }
+
+/* Holiday lightbox (components/HolidayLightbox.tsx) — motion-safe only. */
+@keyframes holiday-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes holiday-rise {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: none; }
+}

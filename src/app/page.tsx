@@ -7,6 +7,7 @@ import { WatchLiveButton } from "@/components/WatchLiveButton";
 import { Reveal } from "@/components/Reveal";
 import { SectionHeader } from "@/components/SectionHeader";
 import { HomeSpotlight } from "@/components/HomeSpotlight";
+import { HolidayLightbox } from "@/components/HolidayLightbox";
 import { WeeklyRhythm } from "@/components/WeeklyRhythm";
 import { getCalendar } from "@/lib/calendar";
 import { activeSpotlights } from "@/content/spotlights";
@@ -34,6 +35,9 @@ export default async function HomePage() {
 
   return (
     <>
+      {/* Holiday schedule popup — content and end date in src/content/holiday-notice.ts */}
+      <HolidayLightbox />
+
       {/* Hero — service times above the fold is non-negotiable */}
       <section className="relative flex min-h-[540px] items-stretch lg:min-h-[700px]">
         <ImageSlot
