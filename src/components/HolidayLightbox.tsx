@@ -140,18 +140,18 @@ export function HolidayLightbox() {
           <p className="m-0 mt-3 rounded-xl bg-surface px-4 py-3 text-[14.5px] leading-[1.5] text-body">
             {holidayNotice.footnote}
           </p>
-          <div className="mt-5 flex flex-col gap-2.5 sm:flex-row">
+          <div className="mt-5 flex flex-col gap-3 sm:flex-row">
             <button
               type="button"
               onClick={close}
-              className="inline-flex h-12 flex-1 items-center justify-center rounded-full bg-primary px-6 text-[15px] font-bold text-white hover:bg-primary-deep"
+              className="inline-flex min-h-[54px] w-full shrink-0 items-center justify-center rounded-full bg-primary px-6 text-base sm:flex-1 font-bold text-white hover:bg-primary-deep"
             >
               Got it
             </button>
             <Link
               href={holidayNotice.link.href}
               onClick={close}
-              className="inline-flex h-12 flex-1 items-center justify-center rounded-full border-[1.5px] border-primary px-6 text-[15px] font-bold text-primary no-underline hover:bg-teal-50"
+              className="inline-flex min-h-[54px] w-full shrink-0 items-center justify-center rounded-full border-[1.5px] border-primary px-6 text-base sm:flex-1 font-bold text-primary no-underline hover:bg-teal-50"
             >
               {holidayNotice.link.label}
             </Link>
