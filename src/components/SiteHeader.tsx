@@ -4,7 +4,40 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
+import { OPEN_HOLIDAY_EVENT, holidayNotice } from "@/content/holiday-notice";
 import { site, fullAddress } from "@/lib/site";
+
+/**
+ * Thin strip under the service-times bar that reopens the holiday
+ * schedule popup. Rendered from the server so the header doesn't jump on
+ * load; it removes itself after `holidayNotice.showUntil`. While it's on
+ * the page, `--holiday-strip-h` (globals.css) pushes the shop's and the
+ * ministry pages' sticky offsets down by its height.
+ */
+function HolidayStrip() {
+  const [visible, setVisible] = useState(true);
+  useEffect(() => {
+    const today = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Chicago" }).format(new Date());
+    if (today > holidayNotice.showUntil) setVisible(false);
+  }, []);
+  if (!visible) return null;
+  return (
+    <div data-holiday-strip className="h-[30px] bg-[#163a2a] text-[12.5px] text-[#f5efe0] lg:text-[13px]">
+      <button
+        type="button"
+        onClick={() => window.dispatchEvent(new Event(OPEN_HOLIDAY_EVENT))}
+        aria-haspopup="dialog"
+        className="mx-auto flex h-full w-full max-w-[1440px] items-center justify-center gap-2 px-5 hover:bg-white/5 lg:px-14"
+      >
+        <span aria-hidden className="size-1.5 rounded-full bg-[#e2ab37]" />
+        <span>{holidayNotice.strip.text}</span>
+        <span className="font-bold text-[#e2ab37] underline decoration-[#e2ab37]/50 underline-offset-2">
+          {holidayNotice.strip.action}
+        </span>
+      </button>
+    </div>
+  );
+}
 
 const navItems = [
   { label: "This Week", href: "/events" },
@@ -91,6 +124,8 @@ export function SiteHeader() {
           </p>
         </div>
       </div>
+
+      <HolidayStrip />
 
       <div className="mx-auto flex h-16 max-w-[1440px] items-center justify-between gap-6 px-5 lg:h-[82px] lg:px-14">
         <Logo />

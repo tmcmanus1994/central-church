@@ -312,7 +312,7 @@ export function MinistryPage({
           {ministry.contact ? (
             <div
               data-sticky-contact
-              className="flex flex-col items-center gap-3.5 rounded-[18px] border border-line bg-white p-6 text-center lg:sticky lg:top-[151px] lg:z-10 lg:p-7"
+              className="flex flex-col items-center gap-3.5 rounded-[18px] border border-line bg-white p-6 text-center lg:sticky lg:top-[calc(151px+var(--holiday-strip-h,0px))] lg:z-10 lg:p-7"
             >
               <ImageSlot
                 photoKey={key(`ministry.${ministry.slug}.contact`)}

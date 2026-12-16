@@ -6,8 +6,8 @@
  * holidays — Dec. 23, 27, 30. That's two Wednesdays and a Sunday
  * morning", Advent worship nights run through Dec 16, Flying Solo on New
  * Year's Eve, and Key Moments in Church History next semester. Nothing
- * else is implied — the sources don't say worship times change, so this
- * doesn't either.
+ * else is implied. "Sunday worship at 10:15 AM continues as usual" was
+ * confirmed by Travelle on Dec 16 — the emails only mention classes.
  *
  * Each item hides itself after its `date` (Central time), and the whole
  * box stops appearing after `showUntil`. Change `version` whenever the
@@ -29,7 +29,7 @@ export const holidayNotice = {
   eyebrow: "Christmas & New Year",
   title: "Our holiday schedule",
   intro:
-    "Classes take a break for the holidays — two Wednesdays and a Sunday morning. Here's what's happening at Central through the new year.",
+    "Classes take a break for the holidays — two Wednesdays and a Sunday morning — but Sunday worship at 10:15 AM continues as usual. Here's what's happening at Central through the new year.",
   items: [
     {
       date: "2026-12-16",
@@ -46,6 +46,7 @@ export const holidayNotice = {
       date: "2026-12-27",
       when: "Sun, Dec 27",
       title: "No Sunday morning Bible classes",
+      detail: "Worship at 10:15 AM as usual.",
     },
     {
       date: "2026-12-30",
@@ -63,4 +64,9 @@ export const holidayNotice = {
   footnote:
     "In January, Sunday adult classes begin Key Moments in Church History. The full winter schedule is coming soon.",
   link: { label: "See all events", href: "/events" },
+  /** The thin strip under the service-times bar that reopens the box. */
+  strip: { text: "Christmas & New Year schedule", action: "View" },
 };
+
+/** Window event the header strip fires to reopen the lightbox. */
+export const OPEN_HOLIDAY_EVENT = "central:open-holiday-schedule";

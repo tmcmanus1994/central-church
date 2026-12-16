@@ -1,8 +1,9 @@
 "use client";
 
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { holidayNotice } from "@/content/holiday-notice";
+import { OPEN_HOLIDAY_EVENT, holidayNotice } from "@/content/holiday-notice";
 
 const STORAGE_KEY = "central-holiday-notice";
 const OPEN_DELAY_MS = 1200;
@@ -13,7 +14,8 @@ function centralToday(): string {
 }
 
 /**
- * The holiday schedule, as a one-time popup on the homepage.
+ * The holiday schedule, as a one-time popup on the homepage, and on any
+ * page when the header strip asks for it (OPEN_HOLIDAY_EVENT).
  *
  * Opens a moment after the page loads (so it never blocks the hero from
  * painting), once per visitor per `version` — closing it is remembered in
@@ -27,11 +29,23 @@ export function HolidayLightbox() {
   const [today, setToday] = useState<string | null>(null);
   const closeRef = useRef<HTMLButtonElement>(null);
   const openerRef = useRef<HTMLElement | null>(null);
+  const pathname = usePathname();
 
+  // Reopen on request from the header strip, on any page.
+  useEffect(() => {
+    const reopen = () => {
+      setToday(centralToday());
+      setOpen(true);
+    };
+    window.addEventListener(OPEN_HOLIDAY_EVENT, reopen);
+    return () => window.removeEventListener(OPEN_HOLIDAY_EVENT, reopen);
+  }, []);
+
+  // Open by itself only on the homepage, once per visitor.
   useEffect(() => {
     const t = centralToday();
     setToday(t);
-    if (t > holidayNotice.showUntil) return;
+    if (pathname !== "/" || t > holidayNotice.showUntil) return;
     let seen = false;
     try {
       seen = window.localStorage.getItem(STORAGE_KEY) === holidayNotice.version;
@@ -41,7 +55,7 @@ export function HolidayLightbox() {
     if (seen) return;
     const timer = setTimeout(() => setOpen(true), OPEN_DELAY_MS);
     return () => clearTimeout(timer);
-  }, []);
+  }, [pathname]);
 
   function close() {
     setOpen(false);

@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { MobileTabBar } from "@/components/MobileTabBar";
+import { HolidayLightbox } from "@/components/HolidayLightbox";
 import { ChurchJsonLd } from "@/components/JsonLd";
 import { GoogleAnalytics } from "@/components/GoogleAnalytics";
 import { site } from "@/lib/site";
@@ -65,6 +66,8 @@ export default function RootLayout({
         <main className="pb-16 lg:pb-0">{children}</main>
         <SiteFooter />
         <MobileTabBar />
+        {/* Holiday schedule popup — content and dates in src/content/holiday-notice.ts */}
+        <HolidayLightbox />
       </body>
     </html>
   );

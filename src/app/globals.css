@@ -240,3 +240,12 @@ details.faq[open] summary .faq-icon::after {
   from { opacity: 0; transform: translateY(24px); }
   to { opacity: 1; transform: none; }
 }
+
+/*
+  The holiday strip in the header (SiteHeader's HolidayStrip) makes the
+  sticky header 30px taller while it's showing. Sticky offsets that sit
+  under the header add this, and it falls back to 0 once the strip goes.
+*/
+:root:has([data-holiday-strip]) {
+  --holiday-strip-h: 30px;
+}

@@ -138,7 +138,7 @@ export function ShopExperience({ products, settings }: { products: ShopProduct[]
       {/* Shop bar: the Order button lives here rather than in the global
           header, so the rest of the site is untouched. Sticks just under
           the site header (36+64px on phones, 44+82px on desktop). */}
-      <div className="sticky top-[100px] z-30 border-b border-line bg-white/95 backdrop-blur lg:top-[126px]">
+      <div className="sticky top-[calc(100px+var(--holiday-strip-h,0px))] z-30 border-b border-line bg-white/95 backdrop-blur lg:top-[calc(126px+var(--holiday-strip-h,0px))]">
         <div className="mx-auto flex h-14 max-w-[1240px] items-center justify-between gap-4 px-5">
           <span className="text-xs font-bold tracking-[.14em] uppercase text-primary">Central Shop</span>
           <button
@@ -248,7 +248,7 @@ export function ShopExperience({ products, settings }: { products: ShopProduct[]
       </section>
 
       {/* Product grid */}
-      <section id="collection" className="scroll-mt-[160px] py-12 lg:scroll-mt-[190px] lg:pb-[72px]" aria-labelledby="shop-collection-title">
+      <section id="collection" className="scroll-mt-[calc(160px+var(--holiday-strip-h,0px))] py-12 lg:scroll-mt-[calc(190px+var(--holiday-strip-h,0px))] lg:pb-[72px]" aria-labelledby="shop-collection-title">
         <div className="mx-auto max-w-[1240px] px-5">
           <div className="mb-6 flex flex-wrap items-end justify-between gap-3">
             <div>
