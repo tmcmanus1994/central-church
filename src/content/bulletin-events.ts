@@ -90,6 +90,42 @@ export const bulletinEvents: BulletinEvent[] = [
       "The Advent series, hosted by Steven Hovater and company in Fellowship East — three Wednesdays, December 2, 9, and 16. All are welcome. Kids' classes continue as usual; no Wednesday night class on December 23 or 30.",
     tag: "All Church",
   },
+  // Holiday class cancellations — from Jessica's Nov 28 and Dec 5 emails
+  // ("classes will be cancelled for the holidays — Dec. 23, 27, 30") and the
+  // Dec 6 PDF's Looking Ahead. "Worship as usual" confirmed by Travelle on
+  // Dec 16. Also shown in the homepage holiday popup (holiday-notice.ts).
+  {
+    slug: "holiday-no-classes-dec23",
+    title: "No Wednesday Night Classes",
+    start: "2026-12-23T18:30:00-06:00",
+    end: "2026-12-23T19:30:00-06:00",
+    location: "823 W 6th St, Little Rock",
+    description:
+      "Wednesday night classes are cancelled for the holidays. They're off again on December 30, and the January schedule is coming soon.",
+    tag: "All Church",
+    aliases: ["No Class", "No Classes", "No Wednesday Class"],
+  },
+  {
+    slug: "holiday-no-classes-dec27",
+    title: "No Sunday Morning Bible Classes",
+    start: "2026-12-27T09:15:00-06:00",
+    end: "2026-12-27T10:00:00-06:00",
+    location: "823 W 6th St, Little Rock",
+    description:
+      "Sunday morning Bible classes are cancelled for the holidays. Worship at 10:15 AM as usual.",
+    tag: "All Church",
+    aliases: ["No Sunday Class", "No Sunday School"],
+  },
+  {
+    slug: "holiday-no-classes-dec30",
+    title: "No Wednesday Night Classes",
+    start: "2026-12-30T18:30:00-06:00",
+    end: "2026-12-30T19:30:00-06:00",
+    location: "823 W 6th St, Little Rock",
+    description:
+      "Wednesday night classes are cancelled for the holidays. The January schedule is coming soon.",
+    tag: "All Church",
+  },
   {
     slug: "small-groups-dec6",
     title: "Small Groups Meet",
