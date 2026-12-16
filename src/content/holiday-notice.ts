@@ -4,8 +4,9 @@
  * Every line here comes from Jessica Ward's weekly emails and printed
  * bulletins (Nov 22 – Dec 13, 2026): "classes will be cancelled for the
  * holidays — Dec. 23, 27, 30. That's two Wednesdays and a Sunday
- * morning", Advent worship nights run through Dec 16, Flying Solo on New
- * Year's Eve, and Key Moments in Church History next semester. Nothing
+ * morning", Advent worship nights run through Dec 16, and Key Moments in
+ * Church History next semester. Flying Solo (New Year's Eve) is on the
+ * events calendar instead, at Travelle's call on Dec 16. Nothing
  * else is implied. "Sunday worship at 10:15 AM continues as usual" was
  * confirmed by Travelle on Dec 16 — the emails only mention classes.
  *
@@ -52,13 +53,6 @@ export const holidayNotice = {
       date: "2026-12-30",
       when: "Wed, Dec 30",
       title: "No Wednesday night classes",
-    },
-    {
-      date: "2026-12-31",
-      when: "Thu, Dec 31",
-      title: "Flying Solo — New Year's Eve",
-      detail:
-        "An event for single adults of all ages, kicking off a new support group. Marilyn Baker and Neicey Morris-Foster have the details.",
     },
   ] satisfies HolidayItem[],
   footnote:

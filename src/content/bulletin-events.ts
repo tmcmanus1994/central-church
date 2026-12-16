@@ -127,6 +127,22 @@ export const bulletinEvents: BulletinEvent[] = [
     tag: "All Church",
   },
   {
+    slug: "flying-solo-nye-2026",
+    title: "Flying Solo — New Year's Eve",
+    // Dec 12 email: "a New Years Eve event for adults of all ages who are
+    // single… to kick off a group of support called Flying Solo". Time and
+    // place were in an attachment that never reached Drive or Gmail, so it's
+    // date-only with the place marked to be announced.
+    start: "2026-12-31T09:00:00-06:00",
+    allDay: true,
+    location: "Location to be announced",
+    locationTba: true,
+    description:
+      "A New Year's Eve event for adults of all ages who are single. It's intended to kick off a support group called Flying Solo.\nMarilyn Baker and Neicey Morris-Foster are the contacts for info, including the time and place.",
+    tag: "All Church",
+    aliases: ["Flying Solo", "Flying Solo NYE", "New Years Eve Singles"],
+  },
+  {
     slug: "small-groups-dec6",
     title: "Small Groups Meet",
     start: "2026-12-06T09:00:00-06:00",

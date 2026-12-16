@@ -241,17 +241,19 @@ export default async function EventDetailPage({
                 Where
               </span>
               <span className="text-[17px] font-semibold">{event.location}</span>
-              {event.offsite ? null : (
+              {event.offsite || event.locationTba ? null : (
                 <span className="text-base text-body">{fullAddress}</span>
               )}
             </div>
-            <iframe
-              title={`Map showing ${mapQuery}`}
-              src={mapEmbed}
-              loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
-              className="aspect-square w-full rounded-xl border-0"
-            />
+            {event.locationTba ? null : (
+              <iframe
+                title={`Map showing ${mapQuery}`}
+                src={mapEmbed}
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+                className="aspect-square w-full rounded-xl border-0"
+              />
+            )}
             <div className="flex flex-col gap-2.5">
               {event.ctaLabel ? (
                 <Button href={event.ctaHref ?? "/plan-a-visit#contact"} variant="give" full>
@@ -261,9 +263,11 @@ export default async function EventDetailPage({
               <Button href={addToCalendarUrl(event)} variant="outline" full>
                 Add to calendar
               </Button>
-              <Button href={directionsUrl} variant="neutral" full>
-                Get directions
-              </Button>
+              {event.locationTba ? null : (
+                <Button href={directionsUrl} variant="neutral" full>
+                  Get directions
+                </Button>
+              )}
             </div>
           </div>
 

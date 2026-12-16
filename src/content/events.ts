@@ -22,6 +22,12 @@ export interface ChurchEvent {
   location: string;
   /** True when the event happens somewhere other than the church building. */
   offsite?: boolean;
+  /**
+   * True when the place isn't known yet. The event page then skips the map,
+   * the church address, and "Get directions" rather than implying it's at
+   * Central; `location` carries the wording shown instead.
+   */
+  locationTba?: boolean;
   description?: string;
   /**
    * Path under /public when the automation supplies a photo; `null` means the

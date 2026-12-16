@@ -117,6 +117,8 @@ function withBulletin(event: ChurchEvent, source: BulletinEvent): ChurchEvent {
       event.location === DEFAULT_LOCATION ? source.location : event.location,
     offsite:
       event.location === DEFAULT_LOCATION ? source.offsite : event.offsite,
+    locationTba:
+      event.location === DEFAULT_LOCATION ? source.locationTba : false,
     image: event.image ?? eventPhotos[source.slug] ?? source.image,
     tag: source.tag ?? event.tag,
     ministrySlug: event.ministrySlug ?? source.ministrySlug,
